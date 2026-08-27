@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "projectId": "replace-with-storyboard-project-id",
+    "title": "Storyboard-driven video",
+    "aspectRatio": "9:16",
+    "syncedAt": ""
+  },
+  "shots": [
+    {
+      "id": "shot-001",
+      "rollType": "A-ROLL",
+      "mediaType": "video",
+      "duration": 5,
+      "dialogue": "从 Codex Storyboard 同步的第一条台词。",
+      "visualPrompt": "在这里显示第一条分镜的视觉提示。",
+      "generator": "manual",
+      "notes": "生成或导入素材后填写 mediaPath。",
+      "mediaPath": null
+    }
+  ]
+}

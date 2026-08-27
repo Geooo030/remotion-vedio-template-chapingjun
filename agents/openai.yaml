@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion Video Template"
+  short_description: "Build portrait Remotion videos from a reusable frame"
+  default_prompt: "Use $remotion-vedio-template to create a new video from the reusable portrait Remotion frame."
